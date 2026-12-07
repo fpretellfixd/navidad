@@ -1,0 +1,26 @@
+/*
+!/.vercelignore
+!/vercel.json
+!/index.html
+!/package.json
+!/package-lock.json
+!/postcss.config.cjs
+!/tailwind.config.cjs
+!/tsconfig.json
+!/vite.config.ts
+!/src/
+!/shared/
+/shared/*
+!/shared/contracts.ts
+!/shared/initial-lights.ts
+!/shared/initials.ts
+!/public/
+/public/*
+!/public/navidad-intexa-og.png
+
+# Mantén fuera archivos locales aunque estén dentro del código fuente.
+/src/**/.env
+/src/**/.env.*
+/src/**/*.local
+/src/**/*.pem
+/src/**/*.key

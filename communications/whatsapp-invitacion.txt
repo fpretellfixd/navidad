@@ -1,0 +1,10 @@
+✨ Cada persona, una luz.
+
+Esta Navidad queremos celebrar a quienes construyen nuestra historia. Hay una luz en el árbol de Intexa que te está esperando.
+
+Encendé tu luz acá: {{PUBLIC_URL}}
+
+Juntos iluminamos el futuro.
+¡Felices Fiestas y un próspero 2027! 🎄
+
+Nota para el equipo de campaña: reemplazar {{PUBLIC_URL}} por la URL pública aprobada. No agregar tokens ni identificadores personales al mensaje.
